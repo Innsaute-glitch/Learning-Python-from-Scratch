@@ -9,6 +9,7 @@ Welcome to my repository! I am using this space to document my daily progress as
 - Eventually transition from basic scripts to building mini-applications.
 
 ---
+(Adding a small section on how I connected it all to VS Code)
 
 ### 🛠️ How to create and update it in VS Code:
 
@@ -18,4 +19,4 @@ Welcome to my repository! I am using this space to document my daily progress as
 4. Head over to your **Source Control panel** on the left. You'll see `README.md` listed under Changes.
 5. Type a message like `"Added README"` in the box, click **Commit**, and then click **Sync Changes**. 
 
-The moment it uploads, GitHub will automatically render this file beautifully right on the main page of your repository! 
+The moment it uploads, GitHub will automatically render this file right on the main page of the repository!
