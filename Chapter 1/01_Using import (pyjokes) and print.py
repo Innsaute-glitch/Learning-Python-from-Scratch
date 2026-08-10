@@ -1,5 +1,5 @@
 import pyjokes
-print("Generating a joke..")
+print("---- Generating a joke ---\n")
 # Comment: This will get a joke after defining a variable
 '''Trying Out Multi Line comments
 does it work? It does!'''

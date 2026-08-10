@@ -34,3 +34,5 @@ print(tupp.count(1))
 tupp3 = (1,2,3,4,5,6)
 a,b,c,d,e,f = tupp3
 print(a,b,c,d,e,f)
+
+# Lists inside lists is also allowed in python btw
