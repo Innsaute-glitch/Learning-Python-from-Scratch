@@ -150,7 +150,7 @@ m.groups()   # ('2026', '08', '12')
 | Syntax | What it is |
 |---|---|
 | `(re)` | capturing group |
-| `(?:re)` | **non-capturing** group — scoping only, doesn't clutter `.groups()` |
+| `(?:re)` | **non-capturing** group — basically what not to capture seperately. For example (?:[./]\d+)? says that there might be only ONE (by ? symbol) optional tail behind an integer give (tail like /2 or .2234). So basically, if there is - then don't capture it seperately. |
 | `(?P<name>re)` | named group — retrieve with `.group('name')` instead of a number |
 
 Use `(?:...)` when you need the grouping behavior but don't actually care about extracting that piece.
@@ -359,3 +359,4 @@ r'^\+?\d{10,15}$'                   # phone number, optional leading +
 r'https?://\S+'                     # a URL
 r'\b\d{4}-\d{2}-\d{2}\b'            # ISO date, YYYY-MM-DD
 ```
+NOTE: [...] matches ONE character from a set; | matches entire alternative patterns of ANY length — use | whenever an option is more than one character (e.g. "dot followed by digit" needs |\.\d, not [(.\d)]).
